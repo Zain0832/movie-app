@@ -1,0 +1,163 @@
+/* 
+
+.details-container {
+  padding: 2rem 1rem;
+  max-width: 1100px;
+  margin: 0 auto;
+  color: #fff;
+}
+
+.back-btn {
+  background: linear-gradient(90deg, #6c63ff, #00e1ff);
+  color: #050515;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+  margin-bottom: 1.5rem;
+}
+
+.back-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(108, 99, 255, 0.3);
+}
+
+.movie-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+}
+
+.poster {
+  width: 260px;
+  border-radius: 10px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+}
+
+.info {
+  flex: 1;
+  min-width: 250px;
+}
+
+.info h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.meta {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+}
+
+.desc {
+  line-height: 1.6;
+  font-size: 1rem;
+  color: #ddd;
+  max-width: 600px;
+}
+
+.rec-title {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.rec-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1.5rem;
+}
+
+.rec-card {
+  background: #111;
+  border-radius: 10px;
+  padding: 10px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  cursor: pointer;
+}
+
+.rec-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(108, 99, 255, 0.2);
+}
+
+.rec-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.rec-card h3 {
+  margin-top: 10px;
+  font-size: 1rem;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .movie-details {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .poster {
+    width: 200px;
+  }
+
+  .info {
+    text-align: center;
+  }
+} */
+
+.details {
+  padding: 3rem 1rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.details-card {
+  display: flex;
+  gap: 2rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+}
+
+.poster {
+  width: 300px;
+  border-radius: 10px;
+}
+
+.info {
+  color: #fff;
+  line-height: 1.5;
+}
+
+.info h2 {
+  margin-bottom: 1rem;
+  color: #6c63ff;
+}
+
+.plot {
+  margin-top: 1rem;
+  color: rgba(255,255,255,0.8);
+}
+
+.loading, .error {
+  text-align: center;
+  padding: 2rem;
+  color: #ccc;
+}
+
+@media (max-width: 768px) {
+  .details-card {
+    flex-direction: column;
+    align-items: center;
+  }
+  .poster {
+    width: 80%;
+  }
+}
